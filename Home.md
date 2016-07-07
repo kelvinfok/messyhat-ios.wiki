@@ -20,7 +20,7 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+MessyHat is a crowdsourcing platform that allows people to learn skills from each other.
 
 #### Audience
 [who is this app targeting?]
