@@ -49,9 +49,13 @@ The user of the app can search for people on the platform and negotiate a barter
   * Listing Screen
     * Shows Search bar (with filter), listings and toolbar.
 
-  * [list all views you will need]
-  * [list all views you will need]
-  * [list all views you will need]
+  * Filter Screen
+    * Shows advanced filters.
+
+  * Login Screen
+
+  * Profile Screen
+
 * View Controllers
   * [list all view controllers you will need]
 * Other Classes
