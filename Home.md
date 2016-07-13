@@ -26,7 +26,7 @@ MessyHat is a crowdsourcing platform that allows people to learn skills from eac
 The app targets audience of the age from 25-65 years old who are avid learners & coaches.
 
 #### Experience
-The app user is able to find people on the app who possess certain skills and can negotiate a barter trade.
+The user of the app can search for people on the platform and negotiate a barter trade to teach and learn from each other.
 
 [Back to top ^](#)
 
