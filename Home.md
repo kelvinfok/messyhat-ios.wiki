@@ -45,7 +45,10 @@ The user of the app can search for people on the platform and negotiate a barter
 * Views
   * Splash Screen
     * Shows logo
-  * [list all views you will need]
+
+  * Listing Screen
+    * Shows Search bar (with filter), listings and toolbar.
+
   * [list all views you will need]
   * [list all views you will need]
   * [list all views you will need]
