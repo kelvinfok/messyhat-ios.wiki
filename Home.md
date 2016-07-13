@@ -43,6 +43,11 @@ The user of the app can search for people on the platform and negotiate a barter
 
 #### Views, View Controllers, and other Classes
 * Views
+  * Splash Screen
+    * Shows logo
+  * [list all views you will need]
+  * [list all views you will need]
+  * [list all views you will need]
   * [list all views you will need]
 * View Controllers
   * [list all view controllers you will need]
