@@ -50,7 +50,7 @@ The user of the app can search for people on the platform and negotiate a barter
   * [list any other classes you will need]
 
 #### Data models
-* [list all Parse data models your app will need]
+![](http://i.imgur.com/2NNF41P.jpg)
 
 [Back to top ^](#)
 
