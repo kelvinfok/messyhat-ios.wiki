@@ -35,10 +35,11 @@ The user of the app can search for people on the platform and negotiate a barter
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+
+![](http://i.imgur.com/MTSyQmy.jpg)
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Facebook Login
 
 #### Views, View Controllers, and other Classes
 * Views
