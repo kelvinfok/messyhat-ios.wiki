@@ -79,9 +79,10 @@ The user of the app can search for people on the platform and negotiate a barter
 * Scaffold must be completed
 * Database must be created
 * App must connect to database
+* Key features must be completed
 
 #### Week 6
-* Generate a basic scaffold and making sure all parts connect
+* User testing
 
 #### Week 7
 
