@@ -71,26 +71,22 @@ The user of the app can search for people on the platform and negotiate a barter
 ### MVP Milestones
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
-#### Week 1
-_planing your app_
-* [goals for the week]
-
-#### Week 2
-_finishing a usable build_
-* [goals for the week, should be finishing a usable app]
-
-#### Week 3
-* [goals for the week]
-
 #### Week 4
-* [goals for the week, should be finishing all core features]
+
+* Learn swift advance fundamentals/ Auto Layout
 
 #### Week 5
-_starting the polish_
-* [goals for the week]
+* Scaffold must be completed
+* Database must be created
+* App must connect to database
 
 #### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Generate a basic scaffold and making sure all parts connect
+
+#### Week 7
+
+* Cleaning up UI
+* Publishing to the App Store
+
 
 [Back to top ^](#)
